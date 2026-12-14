@@ -1,93 +1,44 @@
-### Hi there, I'm Madhur 👋
+# Madhur Gupta
 
-I'm a passionate software developer who loves building things that scale — from high-performance backend systems to sleek, interactive frontends.
+**Associate VP at JPMorgan Chase · Applied AI & full-stack engineering · Bengaluru, India**
 
-- 💼 Currently building enterprise-grade microservices @ JPMorgan Chase, India  
-- 🚀 Crafting reusable component libraries, automating deployments, and drinking too much coffee  
-- 🧠 Fan of clean code, system design, and pushing the limits of React + Spring Boot  
-- 🤝 Always happy to collaborate, contribute, or mentor fellow builders
+I build software that helps people find information and make decisions. I have 8+ years of experience building search, forecasting and recommendation systems across banking, travel and local services.
 
----
+[AI/ML portfolio](https://madhurgupta.web.app/portfolio) · [Résumé](https://madhurgupta.web.app/resume) · [LinkedIn](https://www.linkedin.com/in/madhur-gupta/) · [Email](mailto:guptamadhur96@gmail.com)
 
-### 🛠️ Tech Playground
+## Featured project
 
-`Java 21` • `Spring Boot 3` • `Kafka` • `MongoDB`  
-`React 19` • `SCSS` • `Vite` • `LangChain4j`  
-`Docker` • `GitHub Actions` • `Microservices` • `LLM AI Tooling`
+### [Semantic Spotter](https://github.com/guptamadhur/Semantic-Spotter) · Retrieval-augmented generation
 
----
+**Which passages in an insurance policy support an answer to a coverage question?** I built a notebook that searches seven policy PDFs and gives a language model the most relevant passages as context.
 
-## 🔍 Recent Work & Study
+- **Index** — Split policy pages into overlapping chunks, cache their embeddings and store them in FAISS.
+- **Retrieve** — Select a diverse set of candidate passages, then rerank them with a Hugging Face cross-encoder.
+- **Check** — Run example questions and compare the answers with the source policies to spot missing context.
 
-At Makemytrip, I work on the **Ground Transport domain** (Mobile, Web, iOS, Android), building **personalised travel suggestions** using:
+[Explore the notebook and validation questions](https://github.com/guptamadhur/Semantic-Spotter/blob/production/semantic-spotter-langchain-reference_Madhur_Gupta.ipynb)
 
-- Search & booking history
-- Promotion & review engine optimisation
-- UX/UI redesign for better discoverability
+## Machine learning & data analysis
 
-📈 Result: ~10% increase in conversions via backend optimisations and persuasive UX.
+| Project | What I explored | Methods |
+| --- | --- | --- |
+| [Skin lesion classification](https://github.com/guptamadhur/MelanomaDetectionAssignment) | How to train a classifier on nine unevenly represented categories of skin lesion images. This was an academic study, without clinical validation. | Convolutional neural networks, image augmentation, TensorFlow |
+| [Bike-sharing demand](https://github.com/guptamadhur/Bike-Sharing-Assignment) | Which features help predict daily rentals, and how does regularisation affect the model? | Linear regression, Ridge, Lasso, recursive feature elimination |
+| [Lending Club risk analysis](https://github.com/guptamadhur/LendingClubCaseStudy) | In a team case study, we examined how borrower and loan characteristics varied across repayment outcomes. | Exploratory data analysis, Python, pandas |
 
----
+## Engineering experience
 
-## 🤝 Let's Collaborate
+**JPMorgan Chase** · Promoted from Associate to Associate VP in November 2025
 
-I'm open to learning and contributing to projects in:
-- React + Spring Boot stacks
-- Distributed systems or AI-powered tools
-- Open-source, startups, or experimental tech playgrounds
+- Built forecasting models in Python and TensorFlow. Applied natural language processing to improve search relevance by 35% and reduce response time by 20%.
+- Combined Splunk logs and Dynatrace data in an AI-assisted tool that helps engineers investigate production incidents.
+- Built reusable Spring Boot libraries for database configuration across 18+ microservices, reducing deployment time by 40%.
 
-> _Got something cool? Let’s build it together._
+**MakeMyTrip** · Promoted from Software Developer I to Senior Software Developer II in January 2022
 
----
+- Built a travel personalisation engine that processed over one million interactions a day and helped increase conversion by 10%.
+- Developed React components and an A/B testing framework to measure how product changes affected engagement.
 
-## 📬 Reach Out
+## Collaboration
 
-<div align="left">
-  <a href="mailto:guptamadhur96@gmail.com" target="_blank" title="Email">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/madhur-gupta" target="_blank" title="LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/guptamadhur" target="_blank" title="Instagram">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/themadhurgupta" target="_blank" title="Twitter">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://facebook.com/themadhurgupta" target="_blank" title="Facebook">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-</div>
-
----
-
-> _“Code is not just syntax — it's how you think, scale, and connect ideas.”_  
-> – Madhur Gupta
-
-
-<!---
-**Linkedin** https://www.linkedin.com/in/madhur-gupta/
-<a href="https://youtube.com/madhurgupra">
-  <img align="left" alt="Madhur Gupta - Youtube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg"/>
-</a>
-
- <a href="mailto:guptamadhur96@gmail.com">
-  <img align="left" alt="Madhur Gupta - Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/gmail.svg"/>
-</a>
-<a href="https://linkedin.com/in/madhur-gupta">
-  <img align="left" alt="Madhur Gupta - LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg"/>
-</a>
-<a href="https://instagram.com/guptamadhur">
-  <img align="left" alt="Madhur Gupta - Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg"/>
-</a>
-<a href="https://twitter.com/themadhurgupta">
-  <img align="left" alt="Madhur Gupta - Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg"/>
-</a>
-<a href="https://facebook.com/themadhurgupta">
-  <img align="left" alt="Madhur Gupta - Facebook" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg"/>
-</a>
- -->
-
-<br />
-<br />
+I’m interested in open-source work on retrieval quality, NLP and tools for evaluating AI applications. If you’re working on a related problem, [get in touch](mailto:guptamadhur96@gmail.com).
