@@ -4,7 +4,7 @@
 
 I build software that helps people find information and make decisions. I have 8+ years of experience building search, forecasting and recommendation systems across banking, travel and local services.
 
-[AI/ML portfolio](https://madhurgupta.web.app/portfolio) · [Résumé](https://madhurgupta.web.app/resume) · [LinkedIn](https://www.linkedin.com/in/madhur-gupta/) · [Email](mailto:guptamadhur96@gmail.com)
+[AI/ML portfolio](https://madhurgupta.web.app/portfolio) · [Résumé](https://madhurgupta.web.app/resume) · [LinkedIn](https://www.linkedin.com/in/madhur-gupta/)
 
 ## Featured project
 
@@ -41,4 +41,4 @@ I build software that helps people find information and make decisions. I have 8
 
 ## Collaboration
 
-I’m interested in open-source work on retrieval quality, NLP and tools for evaluating AI applications. If you’re working on a related problem, [get in touch](mailto:guptamadhur96@gmail.com).
+I’m interested in open-source work on retrieval quality, NLP and tools for evaluating AI applications. If you’re working on a related problem, [connect on LinkedIn](https://www.linkedin.com/in/madhur-gupta/).
